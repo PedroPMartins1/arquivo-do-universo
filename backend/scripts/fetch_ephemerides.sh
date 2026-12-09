@@ -3,7 +3,7 @@
 set -euo pipefail
 dest="${ARQUIVO_EPHEMERIS_PATH:-$(cd "$(dirname "$0")/../.." && pwd)/data/ephe}"
 mkdir -p "$dest"
-swiss="https://raw.githubusercontent.com/aloistr/swisseph/master/ephe"
+swiss="https://raw.githubusercontent.com/aloistr/swisseph/cae9ecd4b201544d85e411aced17660932514d43/ephe"
 while read -r sha name url; do
   if [ ! -f "$dest/$name" ] || ! echo "$sha  $dest/$name" | sha256sum -c --quiet - 2>/dev/null; then
     curl -sfL --retry 3 -o "$dest/$name" "$url"
