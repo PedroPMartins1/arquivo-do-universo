@@ -5,8 +5,8 @@ Lacunas recuperadas do dossiê §53. Uma lacuna só fecha com uma fonte (convers
 | ID | Lacuna | Bloqueia | Estado | Notas |
 |---|---|---|---|---|
 | L-001 | Texto integral das primeiras conversas de conceção da app astrológica | — | **parcialmente fechada** | Prompt original e parte da conversa recebidos ([conversa-original-chatgpt.txt](../dossie/conversa-original-chatgpt.txt)); a conversa termina nas Revelações do Dia |
-| L-002 | Definição exata da opção C do Mapa Natal | — | **resolvida** ([D-019](decisoes.md)) | Era sobre o aspeto visual do mapa; fica por definir mais tarde, sem impacto no cálculo |
-| L-003 | Definição exata da opção C para a hora de nascimento | — | **resolvida** ([D-020](decisoes.md)) | Data e hora de nascimento têm de ser exatas |
+| L-002 | Definição exata da opção C do Mapa Natal | — | **resolvida** ([D-036](decisoes.md)) | É a interpretação em dois níveis de profundidade (conversas do ChatGPT de 2026-11-11); o registo anterior em D-019 estava errado |
+| L-003 | Definição exata da opção C para a hora de nascimento | — | **resolvida** ([D-035](decisoes.md)) | Três níveis: exata, aproximada ou desconhecida; só a hora exata dá Ascendente e casas |
 | L-004 | Lista integral de funcionalidades e IDs anteriores a F59 | Fase 1 (catálogo final) | aberta | O catálogo usa IDs provisórios `AU-*` até à recuperação |
 | L-005 | Especificação original completa de F60 e F61 | F60/F61 «especificada» | aberta | O F60 avança com o dossiê §18 como base mínima |
 | L-006 | Documento Mestre do Produto, se existir | — | aberta | A visão consolidada está em [visao.md](../produto/visao.md) |
